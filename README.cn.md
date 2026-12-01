@@ -32,7 +32,7 @@ x install snowmachine
 
 - **Code-Review** (2/10) — Found 4/19 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -51,12 +51,12 @@ x install snowmachine
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-09 | 0 | 2 | 1 | 0 | 1 | 7 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 0 | 2 | 1 | 0 | 1 | 7 |
 
 ## 改进这些数据
 
@@ -67,4 +67,4 @@ snowmachine 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T09:07:49Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:55:49Z._
