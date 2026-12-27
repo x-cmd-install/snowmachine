@@ -94,3 +94,15 @@
     - sontek@gmail.com
   licenses:
     - BSD-3-Clause
+- repo: vaur
+  srcname: snowmachine-git
+  binname: snowmachine-git
+  visiblename: snowmachine-git
+  version: r84.e5934aa
+  origversion: r84.e5934aa-1
+  status: rolling
+  summary: A python script that allows your terminal to snow
+  maintainers:
+    - nicknb@aur
+  licenses:
+    - BSD-3-Clause
